@@ -103,3 +103,5 @@ Tabela única `doacoes`:
 - Definir se o `contato` fica sempre público ou some atrás de um botão "revelar contato".
 - Eventualmente avaliar login real, se o professor pedir maior controle de acesso.
 - Apagar do Storage as fotos de anúncios excluídos (hoje só o registro no banco é removido; o arquivo fica órfão no bucket).
+
+<!-- teste de deploy: nova maquina configurada em 2026-11-30 -->
